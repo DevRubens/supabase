@@ -5,8 +5,6 @@ Backend no Supabase com:
 - **Postgres** (tabelas, views, triggers e RLS)
 - **Storage** (`exports` para CSV)
 - **Edge Functions** (enviar e-mail de confirmação e exportar CSV)
-- Coleção **Insomnia** para testar rapidamente
-
 ---
 
 ## 📦 Estrutura do projeto
